@@ -1,6 +1,6 @@
 cask "thaytool" do
-  version "0.106.0"
-  sha256 "b461146d7cee880d20699eefe23093034f89e3bc0e238472dc3002fd9c72a61e"
+  version "0.107.0"
+  sha256 "01805d48ca5af2ca40ea108965ce036d1739ed85f7b06f48d4e755c461cc209b"
 
   url "https://assets.thaytool.com/releases/stable/v#{version}/Thaytool.dmg"
   name "Thaytool"
